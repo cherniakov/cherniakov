@@ -28,7 +28,7 @@ Candidate of Philosophical Sciences (Russian academic degree) · Education in Ma
 ## Teaching
 
 - Programming Workshop
-- Algorithms and Programming in Python
+- Algorithms and Data Structures in Python
 - Machine Learning
 
 Course information and future learning materials: [Academic website](https://cherniakov.github.io/#teaching).
